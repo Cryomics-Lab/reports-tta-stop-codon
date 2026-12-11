@@ -1,0 +1,7 @@
+Name	Completeness	Contamination	Completeness_Model_Used	Additional_Notes
+GCA_037720395.1.g11	90.15	2.53	Gradient Boost (General Model)	None
+GCA_037720395.1.g111	95.59	2.65	Gradient Boost (General Model)	None
+GCA_037720395.1.g23	95.31	2.74	Gradient Boost (General Model)	None
+GCF_000067165.1.g11	99.23	5.17	Gradient Boost (General Model)	None
+GCF_000067165.1.g111	99.23	4.96	Gradient Boost (General Model)	None
+GCF_000067165.1.g23	99.23	5.04	Gradient Boost (General Model)	None

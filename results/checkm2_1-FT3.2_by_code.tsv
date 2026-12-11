@@ -1,0 +1,4 @@
+Name	Completeness	Contamination	Completeness_Model_Used	Additional_Notes
+1-FT3.2.g11	83.77	0.39	Gradient Boost (General Model)	None
+1-FT3.2.g111	97.48	0.57	Gradient Boost (General Model)	None
+1-FT3.2.g23	97.41	0.55	Gradient Boost (General Model)	None
